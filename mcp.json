@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "paul-canvas": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://canvas-mcp-server.vercel.app/mcp"]
+    },
+    "paul-concept": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://concept-mcp-server.vercel.app/mcp"]
+    },
+    "paul-skills": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://skills-mcp-server.vercel.app/mcp"]
+    },
+    "paul-learner": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://learner-mcp-server.vercel.app/mcp"]
+    }
+  }
+}
