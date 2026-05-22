@@ -2,19 +2,39 @@
   "mcpServers": {
     "paul-canvas": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://canvas-mcp-server.vercel.app/mcp"]
+      "args": [
+        "mcp-remote",
+        "https://mcp-canvas.conceptlearning.app/api/mcp",
+        "--static-oauth-client-info",
+        "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
+      ]
     },
     "paul-concept": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://concept-mcp-server.vercel.app/mcp"]
+      "args": [
+        "mcp-remote",
+        "https://mcp-concept.conceptlearning.app/api/mcp",
+        "--static-oauth-client-info",
+        "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
+      ]
     },
     "paul-skills": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://skills-mcp-server.vercel.app/mcp"]
+      "args": [
+        "mcp-remote",
+        "https://mcp-skills.conceptlearning.app/api/mcp",
+        "--static-oauth-client-info",
+        "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
+      ]
     },
     "paul-learner": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://learner-mcp-server.vercel.app/mcp"]
+      "args": [
+        "mcp-remote",
+        "https://mcp-learner.conceptlearning.app/api/mcp",
+        "--static-oauth-client-info",
+        "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
+      ]
     }
   }
 }

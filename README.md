@@ -13,7 +13,7 @@ Installable bundle for colleagues using **Cursor Desktop** or the **Agents** win
 | `paul-skills` | Employer competency profiles |
 | `paul-learner` | Learner adaptive paths and evidence |
 
-All servers use `mcp-remote` against PAUL's Vercel-hosted endpoints and **OAuth 2.1** via [paul.conceptlearning.app](https://paul.conceptlearning.app). No shared API tokens — each user authorizes their own account.
+All servers use `mcp-remote` against PAUL production endpoints (`mcp-*.conceptlearning.app`) and **OAuth 2.1** via [paul.conceptlearning.app](https://paul.conceptlearning.app). No shared API tokens — each user authorizes their own account.
 
 ### Agent skills
 
@@ -53,10 +53,10 @@ Invoke skills in Agent chat with `/skill-name` or `@skill-name`.
    ln -sf "$(pwd)/paul-cursor-plugin" ~/.cursor/plugins/local/paul-cursor-plugin
    ```
 
-   Or clone the repo and link from anywhere:
+   From a clone elsewhere on disk, use the absolute path to this folder:
 
    ```bash
-   ln -sf /path/to/PAUL_Workspace/paul-cursor-plugin ~/.cursor/plugins/local/paul-cursor-plugin
+   ln -sf "$HOME/EdTechForLearning/PAUL_Workspace/paul-cursor-plugin" ~/.cursor/plugins/local/paul-cursor-plugin
    ```
 
 2. **Restart Cursor** (or Reload Window).
@@ -130,7 +130,9 @@ For full acceptance prompts, see [SkillFirstClaudeTestPromptSequence.md](../Skil
 
 ## Local development (engineers)
 
-This plugin targets **production** MCP URLs. For local servers on ports 3100–3103, use the repo-root [`.cursor/mcp.json`](../.cursor/mcp.json) instead (`paul-*-local` entries).
+This plugin targets **production** MCP URLs. For local servers on ports 3100–3103, temporarily swap `mcp.json` entries to `http://localhost:3100/api/mcp` (and 3101–3103) in a personal override — do not commit localhost URLs to the shared plugin bundle.
+
+If this repo is open as a workspace, project [`.cursor/mcp.json`](../.cursor/mcp.json) and the plugin may both define the same `paul-*` server names; **project config wins**. To test the plugin in isolation, rename `.cursor/mcp.json` briefly and reload Cursor.
 
 ## Updating the plugin
 
@@ -155,6 +157,8 @@ Bump `version` in `.cursor-plugin/plugin.json` when you ship updates to colleagu
 | Browser doesn't open on first call | Ensure `npx mcp-remote` works in a terminal; check MCP Logs in Output panel |
 | 401 / unauthorized | Re-authorize via a new agent prompt, or revoke and reconnect at MCP Access |
 | Skills not found | Confirm skill folders are under `~/.cursor/skills/` or the plugin `skills/` directory; try `/employer-profile-author` explicitly |
+| Unsure if MCP comes from plugin or project | Check **Output → MCP Logs** for the hostname (`mcp-*.conceptlearning.app`), or temporarily rename `.cursor/mcp.json` and reload |
+| Plugin missing in Settings | Verify the symlink target exists: `readlink ~/.cursor/plugins/local/paul-cursor-plugin` |
 | Canvas tools fail | Connect your Canvas token at [Settings → Canvas](https://paul.conceptlearning.app/settings/canvas) |
 
 ## Layout
