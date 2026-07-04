@@ -3,7 +3,7 @@
     "paul-canvas": {
       "command": "npx",
       "args": [
-        "mcp-remote",
+        "mcp-remote@0.1.37",
         "https://mcp-canvas.conceptlearning.app/api/mcp",
         "--static-oauth-client-info",
         "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
@@ -12,7 +12,7 @@
     "paul-concept": {
       "command": "npx",
       "args": [
-        "mcp-remote",
+        "mcp-remote@0.1.37",
         "https://mcp-concept.conceptlearning.app/api/mcp",
         "--static-oauth-client-info",
         "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
@@ -21,7 +21,7 @@
     "paul-skills": {
       "command": "npx",
       "args": [
-        "mcp-remote",
+        "mcp-remote@0.1.37",
         "https://mcp-skills.conceptlearning.app/api/mcp",
         "--static-oauth-client-info",
         "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
@@ -30,7 +30,7 @@
     "paul-learner": {
       "command": "npx",
       "args": [
-        "mcp-remote",
+        "mcp-remote@0.1.37",
         "https://mcp-learner.conceptlearning.app/api/mcp",
         "--static-oauth-client-info",
         "{\"client_id\":\"mcp-remote\",\"client_secret\":\"\"}"
