@@ -2,8 +2,20 @@
   "name": "paul",
   "displayName": "PAUL Learning Platform",
   "description": "Production MCP servers and employer/instructor agent skills for the PAUL learning platform.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "author": {
     "name": "EdTech for Learning"
-  }
+  },
+  "homepage": "https://paul.conceptlearning.app",
+  "repository": "https://github.com/EdTechForLearning/paul-cursor-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "education",
+    "curriculum",
+    "competency",
+    "instructional-design",
+    "canvas-lms",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
 }
